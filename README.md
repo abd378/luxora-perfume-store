@@ -27,7 +27,3 @@ Luxora is a modern ReactJS frontend web application for a luxury perfume store.
 - LocalStorage
 
 ## Setup Instructions
-
-```bash
-npm install
-npm run dev
